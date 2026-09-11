@@ -16,7 +16,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Studying **Applied Informatics** at KNU Kyiv (Faculty of IT, 3rd year)
+- 🎓 Studying **Applied Informatics** at KNU Kyiv (Faculty of IT, 4rd year)
 - 🔬 Passionate about **data pipelines**, **machine learning**, and turning messy open data into useful tools
 - 🏆 Team Captain at **SkelarxMono x Monobank AI Competition** — built a full fraud detection pipeline (LightGBM, Optuna, 0.60 OOF F1)
 - 🗺️ Built a **public civic tool** — geospatial shelter map for Zakarpattia Oblast using Streamlit + CKAN open data API
